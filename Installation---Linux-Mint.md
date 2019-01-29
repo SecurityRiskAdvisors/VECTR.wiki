@@ -1,0 +1,22 @@
+## Software Requirements/Dependencies
+
+* Mint 18+ (Other versions might work as well)
+* curl
+* docker
+* docker-compose
+
+## Installation Process
+
+Please install Mint 18 or 19 on your Host or as a VM prior to beginning these installation steps.  You should have some knowledge of linux, hosted web applications, and Docker prior to this install or it may be difficult to complete.  
+
+
+### Install Dependencies
+
+Run the following in a terminal:
+```bash
+sudo apt-get install curl docker docker.io docker-compose
+```
+
+### Install VECTR
+
+@TODO - add install documentation

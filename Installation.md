@@ -10,3 +10,5 @@
 [Linux Mint Installation (Recommended)](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Linux-Mint)
 
 [Ubuntu Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Ubuntu)
+
+[CentOS Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation-CentOS)

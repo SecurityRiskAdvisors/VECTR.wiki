@@ -1,5 +1,3 @@
-# Installation - Ubuntu
-
 ## Hardware Requirements
 
 * 2 cores recommended

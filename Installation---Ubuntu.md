@@ -1,10 +1,3 @@
-## Hardware Requirements
-
-* 2 cores recommended
-* minimum 4gb ram
-* 2gb+ free space on top of OS install
-
-
 ## Software Requirements/Dependencies
 
 * Ubuntu 18.04 (Other versions might work as well)

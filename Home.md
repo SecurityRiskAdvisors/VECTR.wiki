@@ -1,3 +1,3 @@
 Welcome to the VECTR wiki!
 
-Placeholder...
+[Start here for installation instructions](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation)

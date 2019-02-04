@@ -19,7 +19,7 @@ https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-o
 
 Run the following in a terminal:
 ```bash
-sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
+sudo apt-get install curl
 
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 

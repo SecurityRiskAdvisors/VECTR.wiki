@@ -60,4 +60,4 @@ sudo docker-compose -f docker-compose.yml -f devSsl.yml -p vectr up -d
 
 ## Troubleshooting/Advanced Installation
 
-If you have a very locked down internal network or are performing an advanced installation, please see the VECTR Technical Reference for environment and configuration details
+If you have a very locked down internal network or are performing an advanced installation, please see the [VECTR Technical Reference](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Technical-Reference) for environment and configuration details

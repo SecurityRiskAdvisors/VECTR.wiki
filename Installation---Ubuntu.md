@@ -32,4 +32,4 @@ sudo apt-get install docker-ce docker-compose
 
 ### Install VECTR
 
-@TODO - add install documentation
+[Follow the remaining installation instructions here](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation#vectr-installation-instructions)

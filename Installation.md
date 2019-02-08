@@ -5,10 +5,44 @@
 * minimum 4gb ram
 * 2gb+ free space on top of OS install
 
-## Linux Distribution-specific Installation Instructions
+## Linux Distribution-specific Dependency Installation Instructions
 
-[Linux Mint Installation (Recommended)](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Linux-Mint)
+[Linux Mint Dependency Installation (Recommended)](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Linux-Mint)
 
-[Ubuntu Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Ubuntu)
+[Ubuntu Dependency Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Ubuntu)
 
-[CentOS Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation-CentOS)
+[CentOS Dependency Installation](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation-CentOS)
+
+## VECTR Details
+
+VECTR is a large web application and associated ecosystem.  For easiest installation the VECTR machine requires internet access for Docker containers to update, and for the installer to download files from the VECTR github as needed.  This is a complex installation and the installer tries to take into account edge cases, but some linux expertise and troubleshooting may be required in your specific environment.  
+
+
+## VECTR Installation Instructions
+
+**NOT YET RELEASED**
+
+Clone the VECTR git repository into a folder where VECTR's installation helper and install configuration files will live.  This is a permanent directory, separate from where VECTR will be installed and is meant to help with staging the install so that the application is easier to upgrade in place.
+
+Run the following in a terminal:
+```bash
+git clone https://github.com/SecurityRiskAdvisors/VECTR.git ~/vectr-staging/
+```
+
+OR
+
+Download the repo manually from here into a permanent VECTR installation helper folder:
+
+[VECTR Repository Zip](https://github.com/SecurityRiskAdvisors/VECTR/archive/master.zip)
+
+Run in terminal to verify that the installation files are executable (from within the VECTR installation helper folder):
+```bash
+chmod +x *.sh
+```
+
+Start the installer with sudo:
+```bash
+sudo ./vectr-install.sh
+```
+
+Follow the prompts to install VECTR.  Read the final output of the installer for instructions on starting the docker network and then accessing the site.

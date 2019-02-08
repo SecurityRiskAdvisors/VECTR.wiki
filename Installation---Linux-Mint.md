@@ -19,4 +19,4 @@ sudo apt-get install curl docker docker.io docker-compose
 
 ### Install VECTR
 
-@TODO - add install documentation
+[Follow the remaining installation instructions here](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation#vectr-installation-instructions)

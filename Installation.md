@@ -22,7 +22,7 @@ VECTR is a large web application and associated ecosystem.  For easiest installa
 
 **NOT YET RELEASED**
 
-Clone the VECTR git repository into a folder where VECTR's installation helper and install configuration files will live.  This is a permanent directory, separate from where VECTR will be installed and is meant to help with staging the install so that the application is easier to upgrade in place.
+Clone the VECTR git repository into a folder where VECTR's installation helper and install configuration files will live.  This is a permanent directory, separate from where VECTR will be deployed and is meant to help with staging the install so that the application is easier to upgrade in place.
 
 Run the following in a terminal:
 ```bash

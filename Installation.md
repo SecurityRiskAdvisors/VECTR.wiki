@@ -57,3 +57,7 @@ sudo docker-compose -f docker-compose.yml -f devSsl.yml -p vectr up -d
  # NOTE: VECTR will take 2-5 minutes to deploy for the first time. 
  #  Once deployed you may visit https://sravectr.internal:8081
 ```
+
+## Troubleshooting/Advanced Installation
+
+If you have a very locked down internal network or are performing an advanced installation, please see the VECTR Technical Reference for environment and configuration details

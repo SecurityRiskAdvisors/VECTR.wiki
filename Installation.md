@@ -46,3 +46,14 @@ sudo ./vectr-install.sh
 ```
 
 Follow the prompts to install VECTR.  Read the final output of the installer for instructions on starting the docker network and then accessing the site.
+
+Your final output will vary depending on options selected, but in my case the final output is something like this:
+```
+-------------------- INSTALLATION COMPLETE -----------------------
+ # NOTE: cd to your vectr deploy app directory (ex: cd /home/thebleucheese/vectr/app) then run the following command:
+
+sudo docker-compose -f docker-compose.yml -f devSsl.yml -p vectr up -d
+
+ # NOTE: VECTR will take 2-5 minutes to deploy for the first time. 
+ #  Once deployed you may visit https://sravectr.internal:8081
+```

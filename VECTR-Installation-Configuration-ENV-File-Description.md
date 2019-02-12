@@ -60,4 +60,30 @@ Description of contents:
 
 **MONGO_PORT** - The port on which the VECTR docker mongo container listens for db connections, defaults to 27018.  This is open to the host in case you're trying to connect a BI or mongo database browsing tool like robo3t
 
-**VECTR_SSL_CRT** - The VECTR SSL CRT if specified from another location.  On first run of the installer this will be copied from its specified 
+**VECTR_SSL_CRT** - The VECTR SSL CRT if specified from another location.  On first run of the installer this will be copied from its specified location into the vectr deploy config folder and renamed.  Your original files will not be modified or used.  After first run this should permanently point to the ssl.crt file in the vectr deploy config folder.
+
+**VECTR_SSL_KEY** - The VECTR SSL KEY if specified from another location.  On first run of the installer this will be copied from its specified location into the vectr deploy config folder and renamed.  Your original files will not be modified or used.  After first run this should permanently point to the ssl.crt file in the vectr deploy config folder.
+
+**VECTR_DEPLOY_DIR** - This is where VECTR and its services are actually deployed.  The docker containers use files from this folder.  VECTR configuration files exist in this folder as well.
+
+**VECTR_DATA_DIR** - This is the location where VECTR's mongo database will persist its data.
+
+**TAXII_CERT_DIR** - This is not used for now, leave it as-is.
+
+**CAS_DIR** - The next release of VECTR will have a different authentication service to allow for easier enterprise integration. This will be the location of where that will reside on disk.
+
+**VECTR_CERT_COUNTRY** - Self-signed cert country, you can leave this as-is since it's just for self-signed certs. Only change if necessary for your use. Not used if you specify certs.
+
+**VECTR_CERT_STATE** - Self-signed cert state.
+
+**VECTR_CERT_LOCALITY** - Self-signed cert state.
+
+**VECTR_CERT_ORG** - Self-signed cert organization.
+
+**VECTR_NETWORK_SUBNET** - This specifies a docker network subnet for VECTR. Change this if you end up with network errors or you're running multiple VECTR instances.
+
+**VECTR_NETWORK_NAME** - VECTR network name, only needs to be modified if you're putting this on an existing docker network or running multiple VECTR instances on the same machine.
+
+**VECTR_TOMCAT_CONTAINER_NAME** - VECTR tomcat container name, only needs to be modified if you're running multiple VECTR instances on the same machine.
+
+**VECTR_MONGO_CONTAINER_NAME** - VECTR mongo container name, only needs to be modified if you're running multiple VECTR instances on the same machine.

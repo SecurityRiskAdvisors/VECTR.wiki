@@ -22,7 +22,7 @@ bb9daaabbc33    mongo:3.4               "docker-entrypoint.s…"  sravectr_mongo
 3. To delete your old user db run the following command with your actual VECTR mongo container name in the correct argument position:
 `sudo docker exec -it <YOUR_VECTR_MONGO_CONTAINER_NAME> mongo SRAUSERDB --eval "printjson(db.dropDatabase());"` 
 
-4. Stop your VECTR mongo containers and continue with upgrade instructions below if you received an OK message.
+4. Stop your VECTR mongo containers and continue with upgrade instructions below if you received an OK message.  The new authentication service will create a new default user account and you will be able to create additional accounts in the system.
 
 
 ### Important VECTR Upgrade Concepts:

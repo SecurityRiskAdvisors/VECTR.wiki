@@ -2,6 +2,29 @@
 
 VECTR is a suite of services and components which can be hosted in various environments. Docker helps make it a lot easier to update, but upgrading an existing installation in place can still be challenging.  As a result, we'll discuss a few different options for upgrading, noting their safety and level of risk.  The safest upgrade path is relatively easy to accomplish.
 
+### UPGRADE VERSION WARNING
+
+![WARNING](https://placehold.it/15/f03c15/000000?text=+) **WARNING FOR USERS UPGRADING FROM V5.0 OR EARLIER**
+
+Prior to the VECTR 5.1+ release, VECTR used a different authentication back-end service.  The new service (CAS) is incompatible with user data and credentials from the old service.  If you are upgrading an existing installation prior to 5.1 you will need to perform additional steps to reset your user account to default credentials so you can login.
+
+1. Stop your VECTR docker containers and backup your VECTR data directory by copying the contents of it to a safe backup location (or perform a mongodump into a shared docker volume)  
+
+1. Restart your VECTR docker containers and run `sudo docker ps -a` on your host to get the container name of your VECTR mongo container.  You should see something like the following case where `sravectr_mongo` is my container name:
+
+```bash
+CONTAINER ID    IMAGE                   COMMAND                 NAMES
+bb9eaa6a6030    vectr_tomcat:latest     "catalina.sh run"       sravectr_tomcat
+bb9daaabbc33    mongo:3.4               "docker-entrypoint.s…"  sravectr_mongo
+```
+
+
+3. To delete your old user db run the following command with your actual VECTR mongo container name in the correct argument position:
+`sudo docker exec -it <YOUR_VECTR_MONGO_CONTAINER_NAME> mongo SRAUSERDB --eval "printjson(db.dropDatabase());"` 
+
+4. Stop your VECTR mongo containers and continue with upgrade instructions below if you received an OK message.
+
+
 ### Important VECTR Upgrade Concepts:
 
 **Database Migrations** - When you upgrade VECTR in place you may see a screen that requires you to upgrade your data.  Behind the scenes this runs scripts that manipulate your data to make sure your database matches the latest schema version.  This must be done for every session database including the template database (GoldStandard).  It will prompt a user to perform this task.  In the future there are plans to perform this task automatically on update.
@@ -23,7 +46,7 @@ VECTR is a suite of services and components which can be hosted in various envir
 
 For a parallel deployment upgrade we're going to stop our existing VECTR instance, copy our VECTR data directory somewhere safe, then install a new instance of VECTR and prior to starting that new instance we're going to move our old VECTR data copy into our new VECTR data directory.  Then we're going to start up our new VECTR instance and verify everything works and contains all of our data before archiving our old VECTR instance.
 
-1. Shut down our existing VECTR installation.  Use docker stop commands to shut down any active VECTR containers.
+1. Shut down your existing VECTR installation.  Use docker stop commands to shut down any active VECTR containers.
 
 1. Copy VECTR data directory (something like /home/vectruser/oldvectrinstance/data or /opt/vectr/data) to a safe location.
 

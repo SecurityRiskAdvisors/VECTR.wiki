@@ -4,7 +4,7 @@ VECTR is a suite of services and components which can be hosted in various envir
 
 ### UPGRADE VERSION WARNING
 
-![WARNING](https://placehold.it/15/f03c15/000000?text=+) **WARNING FOR USERS UPGRADING FROM V5.0 OR EARLIER**
+![WARNING](https://placehold.it/15/f03c15/000000?text=+) **WARNING FOR USERS UPGRADING FROM V5.0.\* OR EARLIER**
 
 Prior to the VECTR 5.1+ release, VECTR used a different authentication back-end service.  The new service (CAS) is incompatible with user data and credentials from the old service.  If you are upgrading an existing installation prior to 5.1 you will need to perform additional steps to reset your user account to default credentials so you can login.
 

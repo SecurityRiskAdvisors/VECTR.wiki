@@ -24,6 +24,8 @@ bb9daaabbc33    mongo:3.4               "docker-entrypoint.s…"  sravectr_mongo
 
 4. Stop your VECTR mongo containers and continue with upgrade instructions below if you received an OK message.  The new authentication service will create a new default user account and you will be able to create additional accounts in the system.
 
+Note: if you see a message saying "Hi, admin.  You have successfully logged into the SRA SSO. However, you are seeing this page because CAS does not know about your target destination and how to get you there.", just wait a minute and try navigating to the site again.
+
 
 ### Important VECTR Upgrade Concepts:
 

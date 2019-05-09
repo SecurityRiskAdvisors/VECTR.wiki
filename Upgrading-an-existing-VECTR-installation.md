@@ -2,6 +2,8 @@
 
 VECTR is a suite of services and components which can be hosted in various environments. Docker helps make it a lot easier to update, but upgrading an existing installation in place can still be challenging.  As a result, we'll discuss a few different options for upgrading, noting their safety and level of risk.  The safest upgrade path is relatively easy to accomplish.
 
+[Note: Upgrading from 5.1.3 to 5.1.4 - Easier minor version upgrade process](#513-to-514)
+
 ### UPGRADE VERSION WARNING
 
 ![WARNING](https://placehold.it/15/f03c15/000000?text=+) **WARNING FOR USERS UPGRADING FROM V5.0.\* OR EARLIER**
@@ -80,3 +82,11 @@ The installer script is a riskier option to upgrade an existing VECTR installati
 1. Run the installer with the -e flag and specify your existing .env file
 
 1. If step 2 doesn't automatically work and download the latest VECTR release, download the release zip file and specify both the -e flag with your .env file and the -r flag with the location of the downloaded latest release zip file.  The installer should prompt you for any additional information it needs to upgrade.
+
+## Minor Version Upgrade
+
+### 5.1.3 to 5.1.4
+
+The new Mitre Tactic "Impact" and the heatmap have been updated in version 5.1.4. Note, this is a maintenance release, so this does not require a complex upgrade process if upgrading from 5.1.3.  
+* copy wars in the release package into your existing <VECTR_DEPLOY_DIR>/wars directory. 
+* copy the sra-vectr-root.zip/config/datasets.mitre-cti.json to <VECTR_DEPLOY_DIR>/config/datasets/ 

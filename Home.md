@@ -7,4 +7,4 @@ or [Here to upgrade an existing VECTR instance](https://github.com/SecurityRiskA
 
 ***
 
-Check out our [How-to Videos] for getting started in VECTR once you have it installed (https://github.com/SecurityRiskAdvisors/VECTR/wiki/How-To-Videos)
+Check out our [How-to Videos](https://github.com/SecurityRiskAdvisors/VECTR/wiki/How-To-Videos) for getting started in VECTR once you have it installed 

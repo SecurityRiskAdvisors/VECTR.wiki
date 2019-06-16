@@ -31,6 +31,8 @@ sudo add-apt-repository \
 sudo apt update
 
 sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose
+
+sudo systemctl enable docker
 ```
 
 ### Install VECTR

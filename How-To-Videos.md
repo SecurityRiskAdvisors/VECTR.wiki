@@ -1,3 +1,5 @@
+[VECTR Ubuntu Installation](https://youtu.be/SU6ZFwVyx7E)
+
 [VECTR Terminology](https://youtu.be/SyUZvTD6BDI)
 
 [Quickstart](https://youtu.be/hDd-P4v7KKs)

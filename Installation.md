@@ -5,6 +5,10 @@
 * minimum 4gb ram
 * 2gb+ free space on top of OS install
 
+## Video Guides
+
+[Installing VECTR on Ubuntu LTS using the VECTR installer](https://youtu.be/SU6ZFwVyx7E)
+
 ## Linux Distribution-specific Dependency Installation Instructions
 
 [Linux Mint Dependency Installation (Recommended)](https://github.com/SecurityRiskAdvisors/VECTR/wiki/Installation---Linux-Mint)

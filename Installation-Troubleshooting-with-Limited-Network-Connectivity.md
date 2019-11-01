@@ -1,7 +1,7 @@
 Use the following instructions to install VECTR in an environment with limited networking connectivity.
 
 This includes environments such as:
-* Internal DNS used that blocks, proxies, or doesn't forward connections to Ubuntu/Debian APT repos
+* Internal DNS used that blocks, proxies, redirects, or otherwise doesn't forward connections to Ubuntu/Debian APT repos
 * Heavily proxied corporate environements with non-standard forwarding
 * Lab environments with no external connectivity
 

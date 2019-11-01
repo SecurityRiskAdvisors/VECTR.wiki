@@ -77,4 +77,9 @@ Now you can run the docker-compose command printed at the end of the installer.
 
 ## Installing from scratch - No prior installation attempts
 
-Follow instructions at [Load in pre-built VECTR docker images] above.  Then run the VECTR installer script and follow the instructions at the end.
+Follow instructions at [Load in pre-built VECTR docker images] above.  Then run the VECTR installer script and follow the instructions at the end.  With limited connectivity it's recommended to run the installer with the -r flag to use an existing downloaded copy of the release bundle.
+
+For example, if you have the shell scripts and the release bundle all downloaded to the current working directory you would run:
+```shell
+sudo ./vectr-install.sh -r sra-vectr-runtime-5.3.1-ce.zip
+```

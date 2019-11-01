@@ -30,7 +30,7 @@ If you aren't hosting any other services on this host, you can delete all of the
 
 Use the IMAGE ID from the command you ran previously to remove the image.
 ```shell
-sudo docker rmi <image_name>
+sudo docker rmi <IMAGE_ID>
 ```
 
 **Warning:** You may encounter an error if there's a container using this image.  You'll need to stop and/or delete the container before proceeding.

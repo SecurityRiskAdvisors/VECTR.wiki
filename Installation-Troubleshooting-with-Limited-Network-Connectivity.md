@@ -11,7 +11,7 @@ This includes environments such as:
 
 ### Delete broken VECTR Docker images created by the docker-compose command
 
-First, find out the image name
+First, find out the image IDs for vectr_tomcat, tomcat, and mongo.
 
 ```shell
 sudo docker image ls

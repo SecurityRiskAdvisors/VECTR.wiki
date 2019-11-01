@@ -1,5 +1,3 @@
-# VECTR Installation - Limited Network Connectivity
-
 Use the following instructions to install VECTR in an environment with limited networking connectivity.
 
 This includes environments such as:

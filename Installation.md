@@ -5,6 +5,8 @@
 * minimum 4gb ram
 * 2gb+ free space on top of OS install
 
+If using AWS t3a.medium or equivalent instance type recommended
+
 ## Video Guides
 
 [Installing VECTR on Ubuntu LTS using the VECTR installer](https://youtu.be/SU6ZFwVyx7E)

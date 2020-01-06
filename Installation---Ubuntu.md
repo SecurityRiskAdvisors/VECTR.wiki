@@ -4,6 +4,7 @@
 * curl
 * docker-ce
 * docker-compose
+* unzip
 
 ## Installation Process
 
@@ -30,7 +31,7 @@ sudo add-apt-repository \
 
 sudo apt update
 
-sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose
+sudo apt-get install docker-ce docker-ce-cli containerd.io docker-compose unzip
 
 sudo systemctl enable docker
 ```

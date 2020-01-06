@@ -4,6 +4,7 @@
 * curl
 * docker
 * docker-compose
+* unzip
 
 ## Installation Process
 
@@ -14,7 +15,7 @@ Please install Mint 18 or 19 on your Host or as a VM prior to beginning these in
 
 Run the following in a terminal:
 ```bash
-sudo apt-get install curl docker docker.io docker-compose
+sudo apt-get install curl docker docker.io docker-compose unzip
 ```
 
 ### Install VECTR

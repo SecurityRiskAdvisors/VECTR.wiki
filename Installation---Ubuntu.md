@@ -1,6 +1,6 @@
 ## Software Requirements/Dependencies
 
-* Ubuntu 18.04 (Other versions might work as well)
+* Ubuntu 18.04 (16.04 also supported, 19.10 **not supported** )
 * curl
 * docker-ce
 * docker-compose

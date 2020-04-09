@@ -1,1 +1,2 @@
-Welcome to the VECTR wiki!
+VECTR documentation can be found here:
+[https://docs.vectr.io](https://docs.vectr.io)
